@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deesha Patel | Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#111827;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    padding:100px 8%;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #38bdf8;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.hero p{
+    margin-top:15px;
+    color:#cbd5e1;
+    font-size:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+.section-title{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+.project-card h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+.education-card,
+.cert-card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.contact{
+    text-align:center;
+    background:#111827;
+}
+
+.contact-box{
+    max-width:700px;
+    margin:auto;
+    background:#1e293b;
+    padding:30px;
+    border-radius:15px;
+}
+
+.contact-box p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+footer{
+    background:#0f172a;
+    text-align:center;
+    padding:25px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+footer p{
+    color:#cbd5e1;
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    nav{
+        display:none;
+    }
+
+    .section-title{
+        font-size:30px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">DP</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#certifications">Certificates</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<img src="c:\Users\Deesha\Downloads\WhatsApp Image 2026-06-17 at 10.20.00 PM.jpeg" alt="Deesha Patel">
+
+<h1>Hello, I'm <span>Deesha Patel</span></h1>
+
+<p>B.Tech Computer Science Engineering Student</p>
+
+<p>Web Developer • Java Programmer • AI Enthusiast</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</section>
+
+<section id="about" class="about">
+
+<h2 class="section-title">About Me</h2>
+
+<p>
+I am a Computer Science Engineering student at Parul University passionate about
+Software Development, Web Development, Data Analytics, and Artificial Intelligence.
+I enjoy building innovative solutions and continuously improving my programming
+and problem-solving skills.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">C</div>
+<div class="skill">C++</div>
+<div class="skill">Java</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">MySQL</div>
+<div class="skill">Git & GitHub</div>
+<div class="skill">Data Analysis</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Swasthya Sathi - AI Symptom Checker</h3>
+<p>
+Developed a multilingual healthcare chatbot for rural users to provide
+symptom-based guidance and healthcare awareness.
+</p>
+<br>
+<b>Tech Stack:</b> Python, HTML, CSS, AI
+</div>
+
+<div class="project-card">
+<h3>Smart AI Traffic Management System</h3>
+<p>
+Designed an AI-based traffic optimization system to reduce congestion
+and improve traffic flow efficiency.
+</p>
+<br>
+<b>Tech Stack:</b> Python, AI, Data Analytics
+</div>
+
+<div class="project-card">
+<h3>Personal Portfolio Website</h3>
+<p>
+Designed and developed a responsive portfolio website showcasing projects,
+skills, certifications, and achievements.
+</p>
+<br>
+<b>Tech Stack:</b> HTML, CSS, JavaScript
+</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="section-title">Education</h2>
+
+<div class="education-card">
+<h3>B.Tech Computer Science Engineering</h3>
+<p>Parul University | 2024 - 2028</p>
+</div>
+
+<div class="education-card">
+<h3>Higher Secondary Education</h3>
+<p>Science Stream</p>
+</div>
+
+</section>
+
+<section id="certifications">
+
+<h2 class="section-title">Certifications</h2>
+
+<div class="cert-card">Data Science Fundamentals</div>
+<div class="cert-card">Generative AI Fundamentals</div>
+<div class="cert-card">Artificial Intelligence Basics</div>
+<div class="cert-card">Git & GitHub Essentials</div>
+<div class="cert-card">Web Development Fundamentals</div>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<div class="contact-box">
+
+<p>📧 deeshagangtok@gmail.com</p>
+
+<p>📱 +91 7478521529</p>
+
+<p>💼 LinkedIn: linkedin.com/in/deesha-patel</p>
+
+<p>💻 GitHub: github.com/deesha-patel</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Deesha Patel | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
